@@ -1,5 +1,7 @@
 {
   "name": "verbos-pro",
+  "description": "Aplicación web para estudiar y practicar verbos irregulares y regulares del inglés, con explicaciones en español.",
+  "license": "MIT",
   "private": true,
   "version": "1.0.0",
   "type": "module",
